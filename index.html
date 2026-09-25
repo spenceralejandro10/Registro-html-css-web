@@ -1,82 +1,58 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="es">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Registro</title>
-    <style>
-        body {
-            font-family: Arial, sans-serif;
-            display: flex;
-            justify-content: center;
-            align-items: center;
-            height: 100vh;
-            margin: 0;
-            background-color: #f4f4f4;
-        }
-        .container {
-            background-color: #fff;
-            padding: 20px;
-            border-radius: 5px;
-            box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
-            max-width: 400px;
-            width: 100%;
-        }
-        .container h2 {
-            text-align: center;
-            margin-bottom: 20px;
-        }
-        .form-group {
-            margin-bottom: 15px;
-        }
-        .form-group label {
-            display: block;
-            margin-bottom: 5px;
-        }
-        .form-group input {
-            width: 100%;
-            padding: 10px;
-            border: 1px solid #ccc;
-            border-radius: 5px;
-        }
-        .form-group button {
-            width: 100%;
-            padding: 10px;
-            background-color: #5cb85c;
-            border: none;
-            border-radius: 5px;
-            color: #fff;
-            font-size: 16px;
-        }
-        .form-group button:hover {
-            background-color: #4cae4c;
-        }
-    </style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Biblioteca de Cartas Anime</title>
+<style>
+*{box-sizing:border-box}body{margin:0;font-family:Inter,Segoe UI,Arial,sans-serif;background:#f5f7fb;color:#172033}.app{min-height:100vh}.topbar{background:#111827;color:#fff;padding:22px 32px}.topbar h1{margin:0;font-size:24px}.topbar p{margin:6px 0 0;color:#aeb8c8;font-size:13px}.layout{display:grid;grid-template-columns:300px 1fr;gap:24px;padding:24px;max-width:1600px;margin:auto}.panel,.card{background:#fff;border:1px solid #e3e8f0;border-radius:14px;box-shadow:0 5px 18px rgba(16,24,40,.05)}.panel{padding:20px;height:max-content}.panel h2{font-size:15px;margin:0 0 18px}.field{margin-bottom:16px}.field label{display:block;font-size:12px;font-weight:700;margin-bottom:7px;color:#536074}.field input,.field select{width:100%;height:42px;border:1px solid #ccd4df;border-radius:9px;padding:0 12px;background:#fff;color:#172033;outline:none}.field input:focus,.field select:focus{border-color:#5865f2;box-shadow:0 0 0 3px rgba(88,101,242,.12)}.hint{font-size:12px;line-height:1.5;color:#718096;background:#f7f8fb;border-radius:9px;padding:11px;margin-top:4px}.content{min-width:0}.metrics{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-bottom:18px}.metric{padding:18px}.metric .label{font-size:11px;font-weight:800;color:#7a8699;text-transform:uppercase;letter-spacing:.06em}.metric .value{font-size:28px;font-weight:800;margin-top:7px}.metric .sub{font-size:12px;color:#7a8699;margin-top:4px}.status{display:inline-block;margin-top:9px;padding:5px 9px;border-radius:999px;background:#edf7ef;color:#257a3e;font-size:11px;font-weight:800}.results{overflow:hidden}.results-head{padding:18px 20px;border-bottom:1px solid #e8ecf2;display:flex;align-items:center;justify-content:space-between;gap:12px}.results-head h2{margin:0;font-size:16px}.filter-text{font-size:12px;color:#697588}.table-wrap{overflow:auto;max-height:calc(100vh - 280px)}table{width:100%;border-collapse:collapse;min-width:1200px}th{position:sticky;top:0;background:#f8fafc;text-align:left;font-size:11px;text-transform:uppercase;letter-spacing:.04em;color:#667085;padding:12px;border-bottom:1px solid #e5eaf1;z-index:1}td{padding:12px;font-size:13px;border-bottom:1px solid #edf0f4;white-space:nowrap}tbody tr:hover{background:#fafbff}.num{font-family:Consolas,monospace;font-weight:700;color:#3949ab}.qty{text-align:center;font-weight:800}.empty{padding:50px;text-align:center;color:#7a8699}@media(max-width:900px){.layout{grid-template-columns:1fr}.metrics{grid-template-columns:1fr}.table-wrap{max-height:none}}
+</style>
 </head>
 <body>
-    <div class="container">
-        <h2>Registro</h2>
-        <form action="/registro" method="POST">
-            <div class="form-group">
-                <label for="username">Nombre de usuario</label>
-                <input type="text" id="username" name="username" required>
-            </div>
-            <div class="form-group">
-                <label for="email">Correo electrónico</label>
-                <input type="email" id="email" name="email" required>
-            </div>
-            <div class="form-group">
-                <label for="password">Contraseña</label>
-                <input type="password" id="password" name="password" required>
-            </div>
-            <div class="form-group">
-                <label for="confirm_password">Confirmar Contraseña</label>
-                <input type="password" id="confirm_password" name="confirm_password" required>
-            </div>
-            <div class="form-group">
-                <button type="submit">Registrarse</button>
-            </div>
-        </form>
-    </div>
+<div class="app">
+<header class="topbar"><h1>Biblioteca de Cartas Anime</h1><p>Buscador inteligente y gestión de colección</p></header>
+<main class="layout">
+<aside class="panel">
+<h2>Buscar en la biblioteca</h2>
+<div class="field"><label for="nombre">Nombre de carta</label><input id="nombre" type="search" placeholder="Ej. Pikachu"></div>
+<div class="field"><label for="numero">Número de carta</label><input id="numero" type="text" placeholder="090, 090/090, BT1-010..."></div>
+<div class="field"><label for="franquicia">Franquicia</label><select id="franquicia"><option>Todas</option><option>Pokémon</option><option>Dragon Ball Z</option><option>Naruto</option><option>Digimon</option><option>Yu-Gi-Oh!</option><option>Genérica</option></select></div>
+<div class="hint">Deja los campos en blanco para ver todo el catálogo disponible. El número de carta se trata como texto para conservar ceros iniciales y códigos alfanuméricos.</div>
+</aside>
+<section class="content">
+<div class="metrics">
+<div class="card metric"><div class="label">Cartas encontradas</div><div class="value" id="modelos">7</div><div class="sub">Modelos únicos</div></div>
+<div class="card metric"><div class="label">Total ejemplares</div><div class="value" id="copias">7</div><div class="sub">Copias en inventario</div></div>
+<div class="card metric"><div class="label">Estado del filtro</div><div class="status" id="estado">Catálogo Completo</div><div class="sub" id="descripcion">Todos los registros</div></div>
+</div>
+<div class="card results">
+<div class="results-head"><h2>Resultados</h2><span class="filter-text" id="filtroActivo">Todos los registros</span></div>
+<div class="table-wrap"><table><thead><tr><th>ID</th><th>Franquicia</th><th>Nombre de carta</th><th>Número de carta</th><th>Número normalizado</th><th>Set / Colección</th><th>Rareza</th><th>Tipo</th><th>Idioma</th><th>Año</th><th>Estado</th><th>Cantidad</th><th>Notas</th></tr></thead><tbody id="tbody"></tbody></table></div>
+</div>
+</section>
+</main>
+</div>
+<script>
+const cartas=[
+["PKM-001","Pokémon","Pikachu","090","090","Ejemplo","Común","Pokémon","Español",2026,"Colección",1,"Ejemplo editable"],
+["PKM-002","Pokémon","Pikachu","090/090","090/090","Ejemplo","Rara","Pokémon","Español",2026,"Colección",1,"Ejemplo editable"],
+["DBZ-001","Dragon Ball Z","Goku","001","001","Ejemplo","Común","Personaje","Español",2026,"Colección",1,"Ejemplo editable"],
+["NAR-001","Naruto","Naruto Uzumaki","007","007","Ejemplo","Común","Personaje","Español",2026,"Colección",1,"Ejemplo editable"],
+["DIG-001","Digimon","Agumon","BT1-010","BT1-010","Ejemplo","Común","Digimon","Español",2026,"Colección",1,"Ejemplo editable"],
+["YGO-001","Yu-Gi-Oh!","Dark Magician","LOB-005","LOB-005","Ejemplo","Ultra Rara","Monstruo","Español",2026,"Colección",1,"Ejemplo editable"],
+["GEN-001","Genérica","Carta genérica","A-001","A-001","Ejemplo","Genérica","Otro","Español",2026,"Colección",1,"Ejemplo editable"]
+];
+const $=id=>document.getElementById(id);
+function render(){
+ const n=$("nombre").value.trim().toLowerCase(), num=$("numero").value.trim().toLowerCase(), f=$("franquicia").value;
+ const r=cartas.filter(x=>(!n||x[2].toLowerCase().includes(n))&&(!num||x[3].toLowerCase().includes(num)||x[4].toLowerCase()===num)&&(f==="Todas"||x[1]===f));
+ $("tbody").innerHTML=r.length?r.map(x=>"<tr>"+x.map((v,i)=>`<td class="${i===3||i===4?"num":i===11?"qty":""}">${v}</td>`).join("")+"</tr>").join(""):'<tr><td colspan="13" class="empty">Sin coincidencias</td></tr>';
+ $("modelos").textContent=r.length;$("copias").textContent=r.reduce((s,x)=>s+Number(x[11]||0),0);
+ const full=!n&&!num&&f==="Todas"; $("estado").textContent=full?"Catálogo Completo":"Filtro Aplicado";
+ let d=[n?$("nombre").value.trim():"",num?"#"+$("numero").value.trim():"",f!=="Todas"?"["+f+"]":""].filter(Boolean).join(" ")||"Todos los registros";
+ $("descripcion").textContent=d;$("filtroActivo").textContent=d;
+}
+["nombre","numero","franquicia"].forEach(id=>$(id).addEventListener("input",render));render();
+</script>
 </body>
 </html>
